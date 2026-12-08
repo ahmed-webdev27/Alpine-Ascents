@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climbing Community | Alpine Ascents</title>
+    <meta name="description" content="Find mountaineering clubs and learn about the latest developments in climbing.">
+    <meta property="og:title" content="Climbing Community | Alpine Ascents">
+    <meta property="og:description" content="Connect with clubs and explore changes in the climbing community.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+    <link href="vendor/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Main menu and current page links -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🏔 Alpine Ascents</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="climbing.html">Climbing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="safety.html">Safety</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page"
+                            href="community.html">Community</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <span class="visitor">Visitors: <b id="visitors">0</b></span>
+            </div>
+        </div>
+    </nav>
+    <main id="main-content">
+        <!-- Lists climbing clubs and their websites -->
+        <section id="clubs" class="section dark" data-aos="fade-up">
+            <div class="container">
+                <div class="heading text-center">
+                    <h2>Mountaineering Clubs</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4" data-aos="fade-up">
+                        <div class="feature">
+                            <h4><img class="club-img" src="Images/Pakistanalpineclub.jpeg"
+                                    alt="Pakistan Alpine Club emblem">Pakistan Alpine Club</h4>
+                            <p>Islamabad, Pakistan</p>
+                            <div class="club-actions">
+                                <a class="club-action" href="https://www.alpineclub.org.pk/" target="_blank"
+                                    rel="noopener noreferrer">Visit Website</a>
+                                <a class="club-action" href="https://www.google.com/maps/search/?api=1&amp;query=Pakistan+Alpine+Club%2C+Islamabad%2C+Pakistan"
+                                    target="_blank" rel="noopener noreferrer">View Club Location</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature">
+                            <h4><img class="club-img" src="Images/Americanalpine.jpeg"
+                                    alt="American Alpine Club emblem">American Alpine Club</h4>
+                            <p>United States</p>
+                            <div class="club-actions">
+                                <a class="club-action" href="https://americanalpineclub.org/" target="_blank"
+                                    rel="noopener noreferrer">Visit Website</a>
+                                <a class="club-action" href="https://www.google.com/maps/search/?api=1&amp;query=American+Alpine+Club%2C+Golden%2C+Colorado"
+                                    target="_blank" rel="noopener noreferrer">View Club Location</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature">
+                            <h4><img class="club-img" src="Images/Britishmountainerring.jpeg"
+                                    alt="British Mountaineering Council emblem">British Mountaineering Council</h4>
+                            <p>United Kingdom</p>
+                            <div class="club-actions">
+                                <a class="club-action" href="https://www.thebmc.co.uk/" target="_blank"
+                                    rel="noopener noreferrer">Visit Website</a>
+                                <a class="club-action" href="https://www.google.com/maps/search/?api=1&amp;query=British+Mountaineering+Council%2C+Manchester%2C+United+Kingdom"
+                                    target="_blank" rel="noopener noreferrer">View Club Location</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Highlights useful changes in mountaineering -->
+        <section id="latest" class="container section" data-aos="fade-up">
+            <div class="heading text-center">
+                <h2>Latest Developments</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="feature" data-details="GPS devices and navigation apps can show location and help record a route, but reception, battery life, and device reliability vary. Download maps in advance and carry a map and compass with the skills to use them.">
+                        <img class="latest-img" src="Images/GPSNavigationTechnology.png"
+                            alt="GPS Navigation Technology: smarter, faster, more accurate mountain navigation">
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature" data-details="Modern climbing equipment includes purpose-built helmets, harnesses, ropes, and protection. Equipment must be chosen for the activity, inspected before use, and used according to the maker's instructions and appropriate training.">
+                        <img class="latest-img" src="Images/ModernClimbingEquipment.png"
+                            alt="Modern Climbing Equipment: advanced gear for reaching new heights">
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature" data-details="Mountain forecasts help teams plan around wind, precipitation, temperature, and visibility, but local conditions can differ from forecasts and change quickly. Recheck updates, set a turnaround time, and prepare a safer alternative plan.">
+                        <img class="latest-img" src="Images/WeatherForecasting.png"
+                            alt="Weather Forecasting: accurate mountain forecasts anytime, anywhere">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Site footer and live ticker -->
+    <footer>
+        <h3>🏔 Alpine Ascents</h3>
+        <p>Explore More | Climb Higher | Live Adventure</p>
+        <p>© 2026 Alpine Ascents. All Rights Reserved.</p>
+    </footer>
+    <div class="ticker"><span id="ticker">Welcome to Alpine Ascents | Mountain Adventures</span></div>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1080 @@
+:root {
+    --forest: #102c25;
+    --forest-2: #1c4437;
+    --forest-3: #2d5a47;
+    --gold: #d9ad58;
+    --gold-light: #f0d49b;
+    --cream: #f6f4ed;
+    --paper: #fffefa;
+    --ink: #20332c;
+    --muted: #6e7b73;
+    --line: #e3e6df;
+    --white: #ffffff;
+    --shadow: 0 14px 38px rgba(16, 44, 37, .10);
+}
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 12px;
+    z-index: 2000;
+    padding: 8px 12px;
+    border-radius: 4px;
+    background: var(--white);
+    color: var(--forest);
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+html {
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    padding-bottom: 38px;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', Arial, sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Top menu and visitor badge */
+.navbar {
+    min-height: 78px;
+    padding: 12px 0;
+    background: rgba(16, 44, 37, .97) !important;
+    box-shadow: 0 5px 24px rgba(0, 0, 0, .12);
+    backdrop-filter: blur(12px);
+}
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    color: var(--white) !important;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: .2px;
+    transition: color .25s ease;
+}
+
+.navbar-brand:hover {
+    color: var(--gold-light) !important;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, .35) !important;
+    box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.navbar-nav {
+    align-items: center;
+    gap: 3px;
+}
+
+.nav-link {
+    position: relative;
+    padding: 10px 12px !important;
+    color: rgba(255, 255, 255, .83) !important;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color .25s ease;
+}
+
+.nav-link::after {
+    position: absolute;
+    right: 12px;
+    bottom: 4px;
+    left: 12px;
+    height: 2px;
+    background: var(--gold);
+    content: '';
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--gold-light) !important;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    transform: scaleX(1);
+}
+
+.visitor {
+    display: inline-block;
+    margin-left: 16px;
+    padding: 7px 12px;
+    border: 1px solid rgba(217, 173, 88, .45);
+    border-radius: 30px;
+    color: var(--gold-light);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* Big opening banner */
+.hero {
+    position: relative;
+    display: flex;
+    min-height: 640px;
+    align-items: center;
+    overflow: hidden;
+    padding: 100px 0;
+    background: linear-gradient(90deg, rgba(7, 24, 19, .82), rgba(7, 24, 19, .42) 58%, rgba(7, 24, 19, .12)),
+        url('Images/Alpingclimbing.jpeg') center 48% / cover no-repeat;
+    color: var(--white);
+}
+
+.hero::after {
+    position: absolute;
+    right: -100px;
+    bottom: -180px;
+    width: 430px;
+    height: 430px;
+    border: 1px solid rgba(255, 255, 255, .18);
+    border-radius: 50%;
+    content: '';
+    box-shadow: 0 0 0 35px rgba(255, 255, 255, .035), 0 0 0 70px rgba(255, 255, 255, .025);
+}
+
+.hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    max-width: 850px;
+    margin: 0 0 22px;
+    color: var(--white);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(42px, 6.5vw, 76px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, .22);
+    animation: riseIn .8s ease both;
+}
+
+.hero p {
+    max-width: 610px;
+    margin: 0 0 30px;
+    color: rgba(255, 255, 255, .88);
+    font-size: clamp(15px, 2vw, 19px);
+    animation: riseIn .95s ease both;
+}
+
+.hero .btn {
+    padding: 13px 25px;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    background: var(--gold);
+    color: var(--forest);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .3px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .15);
+    transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
+}
+
+.hero .btn:hover {
+    transform: translateY(-3px);
+    border-color: var(--gold-light);
+    background: var(--gold-light);
+    color: var(--forest);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, .2);
+}
+
+/* Shared page sections and titles */
+.section {
+    padding: 88px 0;
+}
+
+.heading {
+    margin-bottom: 48px;
+}
+
+.heading h2 {
+    margin-bottom: 12px;
+    color: var(--forest);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    letter-spacing: -.7px;
+}
+
+.heading p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.dark {
+    position: relative;
+    overflow: hidden;
+    padding: 88px 0;
+    background: var(--forest);
+    color: var(--white);
+}
+
+.dark::before {
+    position: absolute;
+    top: -150px;
+    right: -150px;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(255, 255, 255, .07);
+    border-radius: 50%;
+    content: '';
+    box-shadow: 0 0 0 35px rgba(255, 255, 255, .025), 0 0 0 70px rgba(255, 255, 255, .02);
+    pointer-events: none;
+}
+
+.dark .container {
+    position: relative;
+    z-index: 1;
+}
+
+.dark .heading h2 {
+    color: var(--white);
+}
+
+.dark .heading p {
+    color: rgba(255, 255, 255, .68);
+}
+
+/* Story and shelter sections */
+#about img,
+.sheltering-img {
+    width: 100%;
+    max-height: 440px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: var(--shadow);
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+#about img:hover,
+.sheltering-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 42px rgba(16, 44, 37, .16);
+}
+
+#about h3,
+#sheltering h3 {
+    margin-bottom: 15px;
+    color: var(--forest);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 29px;
+}
+
+#about p,
+#sheltering p,
+#sheltering li {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+#sheltering ul {
+    padding-left: 20px;
+}
+
+#sheltering li {
+    padding: 5px 0;
+}
+
+/* Reusable card style */
+.feature {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    padding: 28px;
+    border: 1px solid rgba(16, 44, 37, .07);
+    border-bottom: 4px solid var(--gold);
+    border-radius: 9px;
+    background: var(--white);
+    color: var(--ink);
+    box-shadow: 0 7px 22px rgba(16, 44, 37, .055);
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-8px);
+    border-bottom-color: var(--forest-3);
+    box-shadow: var(--shadow);
+}
+
+.feature h4,
+.feature h3 {
+    margin: 0 0 12px;
+    color: var(--forest);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.feature p {
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.feature a {
+    color: var(--forest-3);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.feature a:hover {
+    color: #a7772e;
+}
+
+.feature-details-button {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0 0;
+    padding: 9px 16px;
+    border: 1px solid var(--forest-3);
+    border-radius: 4px;
+    background: var(--forest-3);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.feature-details-button:hover,
+.feature-details-button:focus-visible {
+    border-color: var(--forest);
+    background: var(--forest);
+    color: var(--white);
+}
+
+.feature-details-button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.modal-content {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--ink);
+}
+
+.modal-title {
+    color: var(--forest);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+}
+
+.modal-body {
+    color: var(--muted);
+}
+
+/* Climbing type cards */
+#types .feature {
+    display: flex;
+    min-height: 230px;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0;
+    border: 0;
+    border-radius: 9px;
+    background: var(--forest);
+    color: var(--white);
+}
+
+.types-img {
+    display: block;
+    width: 100%;
+    height: 155px;
+    margin: 0 0 17px;
+    border-radius: 7px 7px 0 0;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+#types .feature h4 {
+    margin: 0;
+    padding: 0 20px 22px;
+    color: var(--white);
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 17px;
+}
+
+/* Technique cards */
+#techniques .feature {
+    display: flex;
+    min-height: 220px;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    text-align: center;
+}
+
+.technique-img {
+    width: 100%;
+    height: 145px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+#techniques .feature strong {
+    color: var(--forest);
+    font-size: 14px;
+}
+
+/* Hazard cards */
+#hazards .feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 235px;
+    padding: 15px;
+    text-align: center;
+}
+
+.hazards-img {
+    width: 100%;
+    height: 145px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+#hazards .feature strong {
+    display: block;
+    color: var(--forest);
+    font-size: 15px;
+}
+
+#hazards .feature-details-button {
+    margin-top: auto;
+}
+
+/* Key mountain numbers */
+#records .feature {
+    display: flex;
+    min-height: 165px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--cream);
+}
+
+#records .feature h3 {
+    margin-bottom: 5px;
+    color: var(--forest-2);
+    font-size: 32px;
+}
+
+#records .feature p {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+/* Climbing club cards */
+#clubs .feature {
+    min-height: 260px;
+    padding: 18px;
+    background: var(--white) !important;
+    text-align: center;
+}
+
+.club-img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    margin: 0 auto 16px;
+    border-radius: 6px;
+    object-fit: contain;
+    background: var(--cream);
+}
+
+#clubs .feature h4 {
+    font-size: 18px;
+}
+
+#clubs .feature p {
+    margin-bottom: 10px;
+}
+
+#clubs .club-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+#clubs .club-action {
+    display: inline-block;
+    min-width: 132px;
+    min-height: 40px;
+    padding: 9px 15px;
+    border: 1px solid var(--forest-3);
+    border-radius: 4px;
+    background: var(--forest-3);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+#clubs .club-action:hover,
+#clubs .club-action:focus-visible {
+    transform: translateY(-1px);
+    border-color: var(--forest);
+    background: var(--forest);
+    color: var(--white);
+}
+
+#clubs .club-action:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.btn-warning {
+    border-color: var(--gold) !important;
+    background: var(--gold) !important;
+    color: var(--forest) !important;
+    font-weight: 700;
+}
+
+.btn-warning:hover {
+    border-color: var(--gold-light) !important;
+    background: var(--gold-light) !important;
+    color: var(--forest) !important;
+}
+
+/* Climber success stories */
+#stories .feature {
+    padding: 26px 30px;
+    border-left: 4px solid var(--gold);
+    border-bottom: 1px solid var(--line);
+    background: var(--cream);
+}
+
+#stories .feature h4 {
+    margin-bottom: 8px;
+}
+
+/* Photos and video cards */
+.gallery-img {
+    width: 100%;
+    height: 260px;
+    border: 0;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 7px 20px rgba(0, 0, 0, .12);
+    transition: transform .4s ease, filter .4s ease, box-shadow .4s ease;
+}
+
+.gallery-img:hover {
+    transform: translateY(-5px) scale(1.025);
+    filter: brightness(.86);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, .2);
+}
+
+.video-card {
+    display: flex;
+    flex-direction: column;
+    padding: 14px;
+}
+
+.video-card .feature-details-button {
+    margin-top: auto;
+}
+
+.gallery-video {
+    width: 100%;
+    height: 100%;
+    background: #000;
+    object-fit: contain;
+}
+
+.video-card h3 {
+    margin: 14px 0 0;
+    color: var(--forest);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 17px;
+}
+
+.gallery-item {
+    padding: 12px;
+    color: var(--forest);
+    text-align: center;
+}
+
+.gallery-item .gallery-img {
+    height: 190px;
+    margin-bottom: 12px;
+}
+
+.gallery-item span {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.gallery-item:hover {
+    color: var(--forest-2);
+}
+
+/* Open-and-close answers */
+.faq-list {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    margin-bottom: 12px;
+    padding: 20px 24px;
+    border: 1px solid rgba(16, 44, 37, .1);
+    border-radius: 8px;
+    background: var(--white);
+    box-shadow: 0 7px 22px rgba(16, 44, 37, .055);
+}
+
+.faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    color: var(--forest);
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    flex: 0 0 auto;
+    color: var(--gold);
+    content: "+";
+    font-size: 26px;
+    line-height: 1;
+}
+
+.faq-item[open] summary::after {
+    content: "×";
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+.faq-answer {
+    margin: 14px 30px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.location-map {
+    display: block;
+    width: 100%;
+    height: min(60vh, 500px);
+    min-height: 340px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--cream);
+    box-shadow: var(--shadow);
+}
+
+.location-status {
+    min-height: 1.5em;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.location-note {
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Recent updates */
+#latest .feature {
+    display: flex;
+    height: 100%;
+    min-height: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px;
+    background: var(--white);
+}
+
+#latest .latest-img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: 165px;
+    border-radius: 6px;
+    background: var(--cream);
+    object-fit: contain;
+}
+
+#latest .feature-details-button {
+    min-width: 140px;
+    font-size: 13px;
+    letter-spacing: .1px;
+}
+
+/* Safety and trip rules */
+.guidelines {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 30px 35px 30px 58px;
+    border: 1px solid rgba(255, 255, 255, .13);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .055);
+    color: rgba(255, 255, 255, .9);
+    font-size: 15px;
+    line-height: 2.2;
+}
+
+.guidelines li {
+    padding-left: 7px;
+}
+
+.guidelines li::marker {
+    color: var(--gold);
+}
+
+/* Shared form panels */
+.form-panel {
+    padding: 32px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.form-panel .form-control {
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #dce2da;
+    border-radius: 4px;
+    background: #fbfcf9;
+    color: var(--ink);
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.form-panel textarea.form-control {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-panel .form-control:focus {
+    border-color: var(--forest-3);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(45, 90, 71, .10);
+}
+
+.form-panel .btn {
+    min-height: 48px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+#result {
+    margin-bottom: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.field-error {
+    min-height: 20px;
+    margin: 3px 0 12px;
+    color: #d93025;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.form-storage-note {
+    margin: 14px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.form-panel .form-control.is-invalid {
+    border-color: #d93025;
+}
+
+/* Ask-a-question form */
+.question-section {
+    max-width: 860px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#questionForm {
+    max-width: 860px;
+}
+
+#questionResult {
+    margin-bottom: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Bottom page links and credits */
+footer {
+    padding: 48px 15px 55px;
+    background: #0a211b;
+    color: var(--white);
+    text-align: center;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+    color: var(--gold-light);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+}
+
+footer p {
+    margin-bottom: 7px;
+    color: rgba(255, 255, 255, .68);
+    font-size: 12px;
+}
+
+/* Fixed welcome strip */
+.ticker {
+    position: fixed;
+    z-index: 1050;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    min-height: 34px;
+    padding: 7px 12px;
+    border-top: 1px solid rgba(16, 44, 37, .12);
+    background: var(--gold);
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .3px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.ticker span {
+    display: inline-block;
+    min-width: max-content;
+}
+
+@keyframes tickerRightToLeft {
+    from {
+        transform: translateX(100vw);
+    }
+
+    to {
+        transform: translateX(calc(-100% - 12px));
+    }
+}
+
+/* Simple entrance motion */
+@keyframes riseIn {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .heading h2 {
+        animation: riseIn .65s ease both;
+    }
+
+    .ticker span {
+        animation: tickerRightToLeft 20s linear infinite;
+    }
+}
+
+/* Layout tweaks for tablets */
+@media (max-width: 991.98px) {
+    .navbar-nav {
+        align-items: stretch;
+        padding-top: 12px;
+    }
+
+    .nav-link {
+        padding: 9px 4px !important;
+    }
+
+    .nav-link::after {
+        right: auto;
+        left: 4px;
+        width: 35px;
+    }
+
+    .visitor {
+        margin: 10px 0 3px;
+        width: fit-content;
+    }
+
+    .hero {
+        min-height: 560px;
+    }
+
+    .section,
+    .dark {
+        padding: 72px 0;
+    }
+
+    .gallery-img {
+        height: 220px;
+    }
+}
+
+/* Layout tweaks for phones */
+@media (max-width: 767.98px) {
+    body {
+        padding-bottom: 42px;
+    }
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .hero {
+        min-height: 490px;
+        padding: 75px 0;
+        background-position: 58% center;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 55px);
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        max-width: 95%;
+        font-size: 15px;
+    }
+
+    .section,
+    .dark {
+        padding: 62px 0;
+    }
+
+    .heading {
+        margin-bottom: 32px;
+    }
+
+    .heading h2 {
+        font-size: 32px;
+    }
+
+    #about h3,
+    #sheltering h3 {
+        margin-top: 8px;
+        font-size: 25px;
+    }
+
+    #types .feature {
+        min-height: 215px;
+    }
+
+    .technique-img,
+    .hazards-img {
+        height: 180px;
+    }
+
+    .gallery-img {
+        height: 210px;
+        margin-bottom: 8px;
+    }
+
+    .form-panel {
+        padding: 22px;
+    }
+
+    .guidelines {
+        padding: 23px 22px 23px 42px;
+        font-size: 13px;
+    }
+
+    .ticker {
+        min-height: 38px;
+        font-size: 10px;
+    }
+}
+
+/* Extra tweaks for small phones */
+@media (max-width: 420px) {
+    .hero {
+        min-height: 440px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .heading h2 {
+        font-size: 28px;
+    }
+
+    .section,
+    .dark {
+        padding: 52px 0;
+    }
+
+    .feature {
+        padding: 22px;
+    }
+
+    .gallery-img {
+        height: 175px;
+    }
+
+    footer h3 {
+        font-size: 24px;
+    }
+}

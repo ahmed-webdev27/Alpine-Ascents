@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountain Gallery | Alpine Ascents</title>
+    <meta name="description" content="Browse climbing photos and watch mountain skills videos.">
+    <meta property="og:title" content="Mountain Gallery | Alpine Ascents">
+    <meta property="og:description" content="Explore climbing, safety, and alpine scenes.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+    <link href="vendor/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Main menu and current page links -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🏔 Alpine Ascents</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="climbing.html">Climbing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="safety.html">Safety</a></li>
+                    <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <span class="visitor">Visitors: <b id="visitors">0</b></span>
+            </div>
+        </div>
+    </nav>
+    <main id="main-content">
+        <!-- Photo and video collection for the site -->
+        <section id="gallery" class="section dark" data-aos="fade-up">
+            <div class="container">
+                <div class="heading text-center">
+                    <h2>Mountain Gallery</h2>
+                    <p>Explore climbing, mountain safety, and alpine organizations through our local photo and video
+                        collection.</p>
+                    <a class="btn btn-warning mt-3" href="#videos">Watch Videos</a>
+                </div>
+
+                <section aria-labelledby="gallery-images-heading">
+                    <div class="heading text-center mb-4">
+                        <h2 id="gallery-images-heading">Images</h2>
+                        <p>Scenes and skills from the world of mountaineering.</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in"><article class="feature gallery-item" data-details="Rock climbing uses natural features such as holds, cracks, and ledges. Climbers choose routes and protection systems suited to the rock, conditions, and their experience."><a href="Images/Rocketclimbing.jpeg" aria-label="Open Rock Climbing image"><img class="gallery-img" src="Images/Rocketclimbing.jpeg" alt="Climber ascending a rock face" loading="lazy" decoding="async"></a><span>Rock Climbing</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="50"><article class="feature gallery-item" data-details="Ice climbing involves moving over frozen water or alpine ice with specialized boots, crampons, and ice tools. Conditions change with temperature, so assessing the ice and using appropriate protection are essential."><a href="Images/Iceclimbing.jpeg" aria-label="Open Ice Climbing image"><img class="gallery-img" src="Images/Iceclimbing.jpeg" alt="Climber on an ice wall" loading="lazy" decoding="async"></a><span>Ice Climbing</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100"><article class="feature gallery-item" data-details="Alpine climbing takes place in high mountain terrain, often combining rock, snow, and glacier travel. Teams need route-finding, weather awareness, and a plan for altitude and retreat."><a href="Images/Alpingclimbing.jpeg" aria-label="Open Alpine Climbing image"><img class="gallery-img" src="Images/Alpingclimbing.jpeg" alt="Alpine climber in a mountain landscape" loading="lazy" decoding="async"></a><span>Alpine Climbing</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="150"><article class="feature gallery-item" data-details="Rope systems support belaying, protection, and team travel. Correct knots, partner checks, and clear communication matter; learn and practice the techniques for your specific activity with qualified instruction."><a href="Images/ropeskills.jpeg" aria-label="Open Rope Skills image"><img class="gallery-img" src="Images/ropeskills.jpeg" alt="Climbing rope and anchor skills" loading="lazy" decoding="async"></a><span>Rope Skills</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in"><article class="feature gallery-item" data-details="Ice axe use varies from support while walking on snow to technical climbing. Safe handling and self-arrest require hands-on practice, and the correct technique depends on slope and snow conditions."><a href="Images/Iceaxeskill.jpeg" aria-label="Open Ice Axe Skills image"><img class="gallery-img" src="Images/Iceaxeskill.jpeg" alt="Climber practicing with an ice axe" loading="lazy" decoding="async"></a><span>Ice Axe Skills</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="50"><article class="feature gallery-item" data-details="Navigation combines map reading, compass use, and GPS as complementary tools. Prepare by studying the route, checking position frequently, and carrying backups that do not depend on battery power or signal."><a href="Images/Navigationimage.jpeg" aria-label="Open Navigation image"><img class="gallery-img" src="Images/Navigationimage.jpeg" alt="Mountain navigation tools" loading="lazy" decoding="async"></a><span>Navigation</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100"><article class="feature gallery-item" data-details="Balanced footwork means placing each step deliberately and shifting weight over secure footholds. Efficient movement conserves energy and improves control on uneven terrain; practice only on routes within your ability."><a href="Images/Footwork.jpeg" aria-label="Open Footwork image"><img class="gallery-img" src="Images/Footwork.jpeg" alt="Climbing footwork technique" loading="lazy" decoding="async"></a><span>Footwork</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="150"><article class="feature gallery-item" data-details="Wind, precipitation, cold, and poor visibility can quickly make mountain travel more difficult. Check current forecasts, carry suitable layers, and set clear conditions for changing plans or turning back."><a href="Images/Extremewhether.jpeg" aria-label="Open Extreme Weather image"><img class="gallery-img" src="Images/Extremewhether.jpeg" alt="Extreme weather over a mountain" loading="lazy" decoding="async"></a><span>Extreme Weather</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in"><article class="feature gallery-item" data-details="Avalanche risk depends on snowpack, weather, and terrain. Review the local avalanche bulletin, avoid terrain beyond the group's training, and carry and know how to use appropriate rescue equipment."><a href="Images/Avalancheimage.jpeg" aria-label="Open Avalanche Awareness image"><img class="gallery-img" src="Images/Avalancheimage.jpeg" alt="Avalanche terrain in the mountains" loading="lazy" decoding="async"></a><span>Avalanche Awareness</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="50"><article class="feature gallery-item" data-details="Rockfall can be triggered by weather, loose terrain, or people above. Helmets, spacing, and choosing protected stopping points reduce exposure but do not remove the hazard."><a href="Images/Fallingrocks.jpeg" aria-label="Open Falling Rocks image"><img class="gallery-img" src="Images/Fallingrocks.jpeg" alt="Falling rock hazard on a mountain route" loading="lazy" decoding="async"></a><span>Falling Rocks</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100"><article class="feature gallery-item" data-details="The American Alpine Club is a US-based membership organization that supports climbers with community resources, publications, grants, and safety education. Visit its official site for current programs."><a href="Images/Americanalpine.jpeg" aria-label="Open American Alpine Club image"><img class="gallery-img" src="Images/Americanalpine.jpeg" alt="American Alpine Club mountain program" loading="lazy" decoding="async"></a><span>American Alpine Club</span></article></div>
+                        <div class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="150"><article class="feature gallery-item" data-details="The British Mountaineering Council represents climbers, hill walkers, and mountaineers in the UK. Its official website provides current information about access, skills, safety, and community work."><a href="Images/Britishmountainerring.jpeg" aria-label="Open British Mountaineering Council image"><img class="gallery-img" src="Images/Britishmountainerring.jpeg" alt="British Mountaineering Council" loading="lazy" decoding="async"></a><span>British Mountaineering Council</span></article></div>
+                    </div>
+                </section>
+
+                <!-- Local videos showing climbing basics and experiences -->
+                <section id="videos" class="mt-5" aria-labelledby="gallery-videos-heading">
+                    <div class="heading text-center mb-4">
+                        <h2 id="gallery-videos-heading">Videos</h2>
+                        <p>Watch practical climbing tips and mountain experiences.</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-3" data-aos="fade-up">
+                            <article class="feature video-card" data-details="A first-person climbing account can help viewers understand the decisions, preparation, and teamwork involved in a day on the mountain. Treat the video as an experience to learn from, not a substitute for hands-on training.">
+                                <div class="ratio ratio-16x9"><video class="gallery-video" controls preload="none" playsinline aria-label="Sharing a climbing experience"><source src="videos/sharingclimbingexperience.mp4" type="video/mp4"></video></div>
+                                <h3>Sharing a Climbing Experience</h3>
+                                <p>A climber shares an experience from the mountain.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                            <article class="feature video-card" data-details="This introductory video presents mountain-climbing basics. Before attempting a route, build fitness, learn essential movement and safety skills, and choose terrain appropriate to your experience.">
+                                <div class="ratio ratio-16x9"><video class="gallery-video" controls preload="none" playsinline aria-label="How to climb a mountain"><source src="videos/Howtoclimbmountain.mp4" type="video/mp4"></video></div>
+                                <h3>How to Climb a Mountain</h3>
+                                <p>An introduction to climbing a mountain.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                            <article class="feature video-card" data-details="This guide looks more closely at climbing techniques and preparation. The right methods depend on route type and conditions, so seek qualified instruction before using technical systems outdoors.">
+                                <div class="ratio ratio-16x9"><video class="gallery-video" controls preload="none" playsinline aria-label="Detailed climbing guide"><source src="videos/detailedclimbing.mp4" type="video/mp4"></video></div>
+                                <h3>Detailed Climbing Guide</h3>
+                                <p>A closer look at climbing techniques and preparation.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                            <article class="feature video-card" data-details="Climbing fundamentals include choosing suitable terrain, using equipment correctly, communicating with partners, and recognizing when to stop. Learn progressively with a qualified instructor or experienced group.">
+                                <div class="ratio ratio-16x9"><video class="gallery-video" controls preload="none" playsinline aria-label="Basics of climbing"><source src="videos/Basicsofclimbing.mp4" type="video/mp4"></video></div>
+                                <h3>Basics of Climbing</h3>
+                                <p>Learn a few fundamentals for getting started.</p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="text-center mt-5">
+                    <a class="btn btn-warning" href="faqs.html">Visit our FAQs</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Site footer and live ticker -->
+    <footer>
+        <h3>🏔 Alpine Ascents</h3>
+        <p>Explore More | Climb Higher | Live Adventure</p>
+        <p>© 2026 Alpine Ascents. All Rights Reserved.</p>
+    </footer>
+    <div class="ticker"><span id="ticker">Welcome to Alpine Ascents | Mountain Adventures</span></div>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

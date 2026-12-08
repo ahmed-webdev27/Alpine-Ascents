@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountain Safety | Alpine Ascents</title>
+    <meta name="description"
+        content="Learn about mountain shelters, hazards, location tools, and basic trip guidelines.">
+    <meta property="og:title" content="Mountain Safety | Alpine Ascents">
+    <meta property="og:description" content="Review practical tips for staying safe in the mountains.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+    <link href="vendor/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Main menu and current page links -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🏔 Alpine Ascents</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="climbing.html">Climbing</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="safety.html">Safety</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <span class="visitor">Visitors: <b id="visitors">0</b></span>
+            </div>
+        </div>
+    </nav>
+    <main id="main-content">
+        <!-- Explains shelter options on the mountain -->
+        <section id="sheltering" class="container section" data-aos="fade-up">
+            <div class="heading text-center">
+                <h2>Mountain Sheltering</h2>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6"><img class="sheltering-img"
+                        src="Images/Alpingclimbing.jpeg" alt="Alpine climber on mountain terrain" loading="lazy"></div>
+                <div class="col-md-6">
+                    <h3>Stay Safe</h3>
+                    <p>Mountain shelters protect climbers from cold weather, rain and strong winds.</p>
+                    <ul>
+                        <li>Mountain tents</li>
+                        <li>Mountain huts</li>
+                        <li>Sleeping bags</li>
+                        <li>Emergency shelters</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- Lists common dangers climbers may face -->
+        <section class="section dark" id="hazards" data-aos="fade-up">
+            <div class="container">
+                <div class="heading text-center">
+                    <h2>Mountaineering Hazards</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4" data-aos="fade-up">
+                        <div class="feature" data-details="Rapidly changing wind, cold, precipitation, or poor visibility can increase exposure and make route-finding difficult. Check forecasts close to departure, carry layers and weather protection, and turn around when conditions deteriorate."><img class="hazards-img" src="Images/Extremewhether.jpeg"
+                                alt="Severe mountain weather"><strong>Extreme Weather</strong></div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature" data-details="Avalanches are a serious risk on snow-covered slopes and runout zones. Check the local avalanche bulletin, choose terrain based on current conditions and group training, carry rescue equipment, and travel with partners who know how to use it."><img class="hazards-img" src="Images/Avalancheimage.jpeg"
+                                alt="Snow-covered avalanche terrain"><strong>Avalanches</strong></div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature" data-details="Loose rock may be dislodged by weather, wildlife, or other climbers, especially in gullies and below cliffs. Wear a helmet where rockfall is possible, keep spacing between people, and avoid lingering beneath exposed slopes."><img class="hazards-img" src="Images/Fallingrocks.jpeg"
+                                alt="Loose rocks on a mountain slope"><strong>Falling Rocks</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Gives users a map and location preview -->
+        <section id="location" class="container section" data-aos="fade-up">
+            <div class="heading text-center">
+                <h2>Find Your Location</h2>
+                <p>View your current location on the map. Your browser will ask permission only when you choose to
+                    locate yourself.</p>
+            </div>
+            <div class="text-center mb-3">
+                <button id="loadMapButton" class="btn btn-warning" type="button">Load Alps Map</button>
+                <button id="locateMeButton" class="btn btn-warning" type="button">Use My Location</button>
+                <p id="locationStatus" class="location-status mt-3" role="status" aria-live="polite">The external map loads only when requested. Select “Load Alps Map” or “Use My Location” to view a map.</p>
+            </div>
+            <iframe id="locationMap" class="location-map" title="Google Maps satellite view of the Alps"
+                src="about:blank" data-alps-map="https://maps.google.com/maps?q=46.8182,8.2275&amp;t=k&amp;z=6&amp;output=embed" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <p class="location-note mt-3">Your location is requested only after you click. If allowed, it is sent to
+                Google Maps to display the map and is not stored by this site. This map is not a substitute for route
+                planning or emergency services. Geolocation requires HTTPS or localhost.</p>
+        </section>
+        <!-- Basic safety reminders for a trip -->
+        <section id="guidelines" class="section dark" data-aos="fade-up">
+            <div class="container">
+                <div class="heading text-center">
+                    <h2>General Guidelines</h2>
+                </div>
+                <ul class="guidelines">
+                    <li>Always check weather conditions.</li>
+                    <li>Carry proper climbing equipment.</li>
+                    <li>Follow experienced mountain guides.</li>
+                    <li>Carry sufficient food and water.</li>
+                    <li>Plan your climbing route.</li>
+                    <li>Understand mountain safety procedures.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <!-- Site footer and live ticker -->
+    <footer>
+        <h3>🏔 Alpine Ascents</h3>
+        <p>Explore More | Climb Higher | Live Adventure</p>
+        <p>© 2026 Alpine Ascents. All Rights Reserved.</p>
+    </footer>
+    <div class="ticker"><span id="ticker">Welcome to Alpine Ascents | Mountain Adventures</span></div>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpine Ascents | Mountain Adventures</title>
+    <meta name="description"
+        content="Explore mountains, climbing styles, safety tips, and the community around Alpine Ascents.">
+    <meta property="og:title" content="Alpine Ascents | Mountain Adventures">
+    <meta property="og:description" content="Discover mountaineering adventures and practical climbing knowledge.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+    <link href="vendor/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Main menu and current page links -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🏔 Alpine Ascents</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="climbing.html">Climbing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="safety.html">Safety</a></li>
+                    <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <span class="visitor">Visitors: <b id="visitors">0</b></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Large welcome banner at the top -->
+    <header class="hero" data-aos="fade-up">
+        <div class="container">
+            <h1>EXPLORE THE<br>WORLD'S HIGHEST PEAKS</h1>
+            <p>Discover mountains, experience adventures and explore nature.</p>
+            <a href="about.html" class="btn btn-warning btn-lg">Explore More</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Main starting points for exploring the site -->
+        <section class="container section" data-aos="fade-up">
+            <div class="heading text-center">
+                <h2>Adventure Starts Here</h2>
+                <p>Explore mountaineering, learn essential skills, and discover the people and places that make every
+                    ascent memorable.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0"><div
+                        class="feature" data-details="Mountaineering brings together travel through mountain terrain, physical endurance, route-finding, and technical climbing. Its history includes exploration as well as modern recreational and expedition climbing.">
+                        <h4>Discover Mountaineering</h4>
+                        <p>Learn about the history, records, and stories behind mountain climbing.</p>
+                        <a class="feature-link" href="about.html">Explore mountaineering</a>
+                    </div></div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100"><div
+                        class="feature" data-details="Rock climbing uses handholds, footholds, and protection on natural or indoor rock. Ice climbing relies on crampons and ice tools, while alpine climbing combines travel over rock, snow, and sometimes glaciers. Each style calls for different skills and equipment.">
+                        <h4>Explore Climbing</h4>
+                        <p>Get to know climbing styles and the techniques used on the mountain.</p>
+                        <a class="feature-link" href="climbing.html">Explore climbing</a>
+                    </div></div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200"><div
+                        class="feature" data-details="Mountain safety starts before leaving: match the route to the group, check local forecasts and hazard reports, carry suitable clothing and equipment, and agree on a turnaround plan. Conditions can change quickly, so be ready to retreat.">
+                        <h4>Prepare for Safety</h4>
+                        <p>Review practical guidance on hazards, shelter, and trip preparation.</p>
+                        <a class="feature-link" href="safety.html">Review safety guidance</a>
+                    </div></div>
+            </div>
+        </section>
+
+        <!-- Short introduction to mountaineering -->
+        <section id="about" class="container section pt-0" data-aos="fade-up">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <img src="Images/Alpingclimbing.jpeg"
+                        class="img-fluid rounded" alt="Alpine climber on mountain terrain">
+                </div>
+                <div class="col-md-6">
+                    <h3>Adventure Starts Here</h3>
+                    <p>Mountaineering is the sport of climbing mountains. It includes physical fitness, climbing skills,
+                        planning and safety knowledge.</p>
+                    <p>Explore beautiful mountains and learn about different climbing adventures.</p>
+                    <a class="btn btn-warning" href="climbing.html">Explore climbing styles</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Site footer and live ticker -->
+    <footer>
+        <h3>🏔 Alpine Ascents</h3>
+        <p>Explore More | Climb Higher | Live Adventure</p>
+        <p>© 2026 Alpine Ascents. All Rights Reserved.</p>
+    </footer>
+    <div class="ticker"><span id="ticker">Welcome to Alpine Ascents | Mountain Adventures</span></div>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
